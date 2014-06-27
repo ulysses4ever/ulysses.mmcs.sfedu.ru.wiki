@@ -1,4 +1,4 @@
-В этом репозитории содержатся исходные коды моей домашней странички на сервере Мехмата ЮФУ.
+В этом репозитории содержатся исходные коды моей [домашней странички][HP] на сервере Мехмата ЮФУ.
 
 Сайт сделан на движке Джекилл, который позволяет избавиться от тяжеловесного HTML в пользу легковесного Markdown (или Textile). Джекилл это приложение (гема) на Руби [\[1\]][Jekyll], по данному набору шаблонов HTML/CSS/Markdown/etc.-файлов оно генерирует статический сайт (HTML/CSS). То есть никаких ПоХаПе и Мускулей.
 
@@ -8,7 +8,7 @@
 
 ***
 
-The sources presented in this repo is for my personal home page on a faculty server.
+The sources presented in this repo is for my [personal home page][HP] on a faculty server.
 
 My site is built with Jekyll engine which provides an ability to use Markdown (or Textile) light-weighted markup instead of plain HTML. Jekyll is a Ruby application (gem), cf. [\[1\]][Jekyll]. Given a set of templated HTML/CSS/Markdown/etc. it generates static web site (HTML/CSS). No PHP/*SQL involved.
 
@@ -20,3 +20,4 @@ The poole [\[3\]][poole] template was used to form a “light” layout of the s
 [Deploy]: http://jekyllrb.com/docs/deployment-methods/#git-post-receive-hook
 [poole]: https://github.com/poole/poole
 [hook]: https://github.com/ulysses4ever/ulysses.mmcs.sfedu.ru/wiki/post-receive
+[HP]: http://mmcs.sfedu.ru/~ulysses/
