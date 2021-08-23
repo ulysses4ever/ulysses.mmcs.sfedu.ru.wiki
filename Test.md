@@ -24,13 +24,7 @@ is stored in a [separate repository](https://github.com/nuprl/prl-info).
 
 ---
 
-**Navigation:**
-
-- [PRL activities](#prl-activities)
-- [Website](#website)
-- [Social](#social)
-- [Contact managers](#contact-managers)
-- [Instructions on editing PRL pages](#instructions-on-editing-prl-pages)
+**Navigation:** see the GitHub sidebar on the right, click the triangle-shaped link.
 
 ---
 
